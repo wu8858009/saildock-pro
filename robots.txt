@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wu8858009.github.io/saildock-pro/sitemap.xml
